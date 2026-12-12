@@ -13,6 +13,17 @@
 			<ContextMenu name="ИсходныеЧислаКонтекстноеМеню" id="4"/>
 			<ExtendedTooltip name="ИсходныеЧислаРасширеннаяПодсказка" id="5"/>
 		</InputField>
+		<Button name="ЗапускЗадача2" id="9">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗапускЗадача2</CommandName>
+			<ExtendedTooltip name="ЗапускЗадача2РасширеннаяПодсказка" id="10"/>
+		</Button>
+		<InputField name="ИсходнаяСтрока" id="11">
+			<DataPath>ИсходнаяСтрока</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИсходнаяСтрокаКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="ИсходнаяСтрокаРасширеннаяПодсказка" id="13"/>
+		</InputField>
 		<InputField name="РезультатВывода" id="6">
 			<DataPath>РезультатВывода</DataPath>
 			<MultiLine>true</MultiLine>
@@ -58,6 +69,21 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ИсходнаяСтрока" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Исходная строка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ЗапускЗадача1" id="1">
@@ -74,6 +100,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ЗапускЗадача1</Action>
+		</Command>
+		<Command name="ЗапускЗадача2" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача2</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача2</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапускЗадача2</Action>
 		</Command>
 	</Commands>
 </Form>
