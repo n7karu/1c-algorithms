@@ -66,6 +66,7 @@
 							<Representation>List</Representation>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>50</MaxWidth>
+							<HeightControlVariant>UseContentHeight</HeightControlVariant>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -116,6 +117,23 @@
 								</InputField>
 							</ChildItems>
 						</Table>
+						<Button name="ЗапускЗадача4" id="41">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗапускЗадача4</CommandName>
+							<ExtendedTooltip name="ЗапускЗадача4РасширеннаяПодсказка" id="42"/>
+						</Button>
+						<InputField name="Версия1" id="43">
+							<DataPath>Версия1</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Версия1КонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="Версия1РасширеннаяПодсказка" id="45"/>
+						</InputField>
+						<InputField name="Версия2" id="46">
+							<DataPath>Версия2</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Версия2КонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="Версия2РасширеннаяПодсказка" id="48"/>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаПравая" id="39">
@@ -245,6 +263,36 @@
 				</Column>
 			</Columns>
 		</Attribute>
+		<Attribute name="Версия1" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия 1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Версия2" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия 2</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ЗапускЗадача1" id="1">
@@ -291,6 +339,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ЗапускЗадача3</Action>
+		</Command>
+		<Command name="ЗапускЗадача4" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача4</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача4</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапускЗадача4</Action>
 		</Command>
 	</Commands>
 </Form>
