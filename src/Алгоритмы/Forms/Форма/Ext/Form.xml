@@ -134,6 +134,17 @@
 							<ContextMenu name="Версия2КонтекстноеМеню" id="47"/>
 							<ExtendedTooltip name="Версия2РасширеннаяПодсказка" id="48"/>
 						</InputField>
+						<Button name="ЗапускЗадача5" id="49">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗапускЗадача5</CommandName>
+							<ExtendedTooltip name="ЗапускЗадача5РасширеннаяПодсказка" id="50"/>
+						</Button>
+						<InputField name="ЧислоДляПреобразования" id="51">
+							<DataPath>ЧислоДляПреобразования</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЧислоДляПреобразованияКонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="ЧислоДляПреобразованияРасширеннаяПодсказка" id="53"/>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаПравая" id="39">
@@ -293,6 +304,21 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ЧислоДляПреобразования" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Число для преобразования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ЗапускЗадача1" id="1">
@@ -354,6 +380,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ЗапускЗадача4</Action>
+		</Command>
+		<Command name="ЗапускЗадача5" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача5</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача5</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапускЗадача5</Action>
 		</Command>
 	</Commands>
 </Form>
