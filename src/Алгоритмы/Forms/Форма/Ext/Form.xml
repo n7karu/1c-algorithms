@@ -145,6 +145,16 @@
 							<ContextMenu name="ЧислоДляПреобразованияКонтекстноеМеню" id="52"/>
 							<ExtendedTooltip name="ЧислоДляПреобразованияРасширеннаяПодсказка" id="53"/>
 						</InputField>
+						<Button name="ЗапускЗадача6" id="54">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗапускЗадача6</CommandName>
+							<ExtendedTooltip name="ЗапускЗадача6РасширеннаяПодсказка" id="55"/>
+						</Button>
+						<SpreadSheetDocumentField name="ТабличныйДокументЗмейки" id="56">
+							<DataPath>ТабличныйДокументЗмейки</DataPath>
+							<ContextMenu name="ТабличныйДокументЗмейкиКонтекстноеМеню" id="57"/>
+							<ExtendedTooltip name="ТабличныйДокументЗмейкиРасширеннаяПодсказка" id="58"/>
+						</SpreadSheetDocumentField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаПравая" id="39">
@@ -319,6 +329,17 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ТабличныйДокументЗмейки" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличный документ змейки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ЗапускЗадача1" id="1">
@@ -395,6 +416,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ЗапускЗадача5</Action>
+		</Command>
+		<Command name="ЗапускЗадача6" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача6</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запуск задача6</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапускЗадача6</Action>
 		</Command>
 	</Commands>
 </Form>
